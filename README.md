@@ -1,4 +1,6 @@
+![Banner](https://github.com/asiereick/programacio-Eick/blob/main/cfr232d513d454aws3.png)
 # programacio-Eick 
+
 Projectes de l'asignatura de 1r de bachillerat - El Calamot
 
 <sub>Nom - Asier
