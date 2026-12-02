@@ -4,7 +4,7 @@ for i in range(4):
     ns = random.sample(range(1, 7), 4)
 
 #para pruebas viendo el codigo
-print(ns) 
+#print(ns) 
 #
 print("")
 
@@ -22,7 +22,6 @@ if max == "M":
     max = 6
 if max == "D":
     max = 3
-
 
 
 
