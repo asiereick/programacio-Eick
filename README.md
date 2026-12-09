@@ -11,8 +11,11 @@ Modalitat - tecnologic</sub>
 ## presentació:
 no tengo ni idea de programar pero poquito a poquito quiero poder gacer un juego de algo.
 
-quizas de los personajes de este artista -->  
-                                                ![cargando](https://github.com/asiereick/programacio-Eick/blob/main/untitled-pixilart.png)
+quizas de los personajes de este artista 
+ |
+ |
+ V 
+![cargando](https://github.com/asiereick/programacio-Eick/blob/main/untitled-pixilart.png)
 
 
 ## Programas fets:
