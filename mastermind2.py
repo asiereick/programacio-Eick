@@ -8,7 +8,7 @@ for i in range(4):
 #
 print("")
 
-print("reglas: escrive 4 numeros del 1 al 6 sin repetir numeros. ""\n" \
+print("reglas: escrive 4 numeros del 1 al 6 sin repetir numeros y pulsa enter. ""\n" \
 "Los numeros que escrivas canviaran a:""\n" \
 "'C' esta en la posicion correcta""\n" \
 "'O' es que esta en otra posicion""\n"

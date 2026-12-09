@@ -11,3 +11,7 @@ Modalitat - tecnologic</sub>
 ## presentació:
 no tengo ni idea de programar pero poquito a poquito quiero poder gacer un juego de algo :P
 
+
+## Programas fets:
+
+MasterMind ---> 
