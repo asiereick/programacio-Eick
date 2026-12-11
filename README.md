@@ -1,4 +1,5 @@
 ![cargando](https://github.com/asiereick/programacio-Eick/blob/main/abdvjabjvhqa.png)
+
 # programacio-Eick 
 
 Projectes de l'asignatura de 1r de bachillerat - El Calamot
