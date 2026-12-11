@@ -17,4 +17,4 @@ no tengo ni idea de programar pero poquito a poquito quiero poder gacer un juego
 
 ## Programas fets:
 
-MasterMind ---> https://asiereick.pyscriptapps.com/plain-salad/latest/
+ <a href="https://asiereick.pyscriptapps.com/plain-salad/latest/" target="_blank" rel="noopener noreferrer">Mastermind</a>
