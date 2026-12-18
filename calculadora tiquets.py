@@ -1,6 +1,6 @@
-nom=input("introdueix el teu nom: ")
-cuants=int(input("introdueix quants tiquets: "))
-preu=float(input("introdueix el preu del tiquet: "))
+nom=input("nom: ")
+cuants=int(input("quantes entrades vols?: "))
+preu=float(input("preu per entrada: "))
 
 
 total=preu*cuants
