@@ -1,0 +1,18 @@
+secret=7
+intent=0
+while intent<4:
+    num=int(input("Introdueix un numero(1-10): "))
+    if num==secret:
+        print("Enhorabona! L'has encertat!")
+        break
+    else:
+        if num<secret:
+            print("Es mes gran!")
+            intent+=1
+        else:
+            print("es mes petit!")
+            intent+=1
+
+if intent==4:
+    print("Has esgotat els intents. El numero era el 7")
+    
