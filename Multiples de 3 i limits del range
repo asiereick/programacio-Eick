@@ -5,3 +5,4 @@ print("Multiples de 3 trobats:")
 for i in range(inici, final):
     if i%3==0:
         print(i)
+    
